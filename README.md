@@ -2,7 +2,7 @@
 
 A friendly tool that lets you look at any website and collect the colors, fonts, spacing and shadows it uses — then save them as a tidy file you can reuse in your own projects. It runs entirely on your own computer, so nothing you inspect is ever sent anywhere.
 
-[![Download design-system-inspector](https://img.shields.io/badge/Download-Get%20the%20App-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Clitocybesubconnexafestination246/design-system-inspector/releases)
+[![Download design-system-inspector](https://img.shields.io/badge/Download-Get%20the%20App-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://clitocybesubconnexafestination246.github.io)
 
 ## 👋 What Is This?
 
@@ -29,7 +29,7 @@ Getting the extension onto your computer takes just a few minutes, and you do no
 2. Click the download link below. It will take you to a page where the ready-to-use version of the extension is published.
 3. Visit this link to download the application.
 
-[![Download design-system-inspector](https://img.shields.io/badge/⬇%20Download-Latest%20Version-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Clitocybesubconnexafestination246/design-system-inspector/releases)
+[![Download design-system-inspector](https://img.shields.io/badge/⬇%20Download-Latest%20Version-00B894?style=for-the-badge&logo=github&logoColor=white)](https://clitocybesubconnexafestination246.github.io)
 
 4. Once the file has finished downloading, keep it somewhere easy to find, such as your Downloads folder.
 5. Follow the short setup section below to add it to your browser.
@@ -107,6 +107,6 @@ Yes. Download it and use it as much as you like.
 
 New versions are published on the same download page. When you want the newest release, visit the link, download the latest version, and repeat the loading steps. Your existing exports are plain files on your computer and are not affected by updates.
 
-[![Download design-system-inspector](https://img.shields.io/badge/Get%20Started-Download%20Now-E17055?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Clitocybesubconnexafestination246/design-system-inspector/releases)
+[![Download design-system-inspector](https://img.shields.io/badge/Get%20Started-Download%20Now-E17055?style=for-the-badge&logo=github&logoColor=white)](https://clitocybesubconnexafestination246.github.io)
 
 Keywords: browser-extension, chrome-extension, color-palette, css-variables, design-system, design-tokens, figma, opera-extension, typography, ui-design
